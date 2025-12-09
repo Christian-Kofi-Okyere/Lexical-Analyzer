@@ -1,0 +1,14 @@
+/Users/christian/Desktop/Fall_2024/CS333/project2/NumberGuessingGame/bin/Debug/net8.0/NumberGuessingGame
+/Users/christian/Desktop/Fall_2024/CS333/project2/NumberGuessingGame/bin/Debug/net8.0/NumberGuessingGame.deps.json
+/Users/christian/Desktop/Fall_2024/CS333/project2/NumberGuessingGame/bin/Debug/net8.0/NumberGuessingGame.runtimeconfig.json
+/Users/christian/Desktop/Fall_2024/CS333/project2/NumberGuessingGame/bin/Debug/net8.0/NumberGuessingGame.dll
+/Users/christian/Desktop/Fall_2024/CS333/project2/NumberGuessingGame/bin/Debug/net8.0/NumberGuessingGame.pdb
+/Users/christian/Desktop/Fall_2024/CS333/project2/NumberGuessingGame/obj/Debug/net8.0/NumberGuessingGame.GeneratedMSBuildEditorConfig.editorconfig
+/Users/christian/Desktop/Fall_2024/CS333/project2/NumberGuessingGame/obj/Debug/net8.0/NumberGuessingGame.AssemblyInfoInputs.cache
+/Users/christian/Desktop/Fall_2024/CS333/project2/NumberGuessingGame/obj/Debug/net8.0/NumberGuessingGame.AssemblyInfo.cs
+/Users/christian/Desktop/Fall_2024/CS333/project2/NumberGuessingGame/obj/Debug/net8.0/NumberGuessingGame.csproj.CoreCompileInputs.cache
+/Users/christian/Desktop/Fall_2024/CS333/project2/NumberGuessingGame/obj/Debug/net8.0/NumberGuessingGame.dll
+/Users/christian/Desktop/Fall_2024/CS333/project2/NumberGuessingGame/obj/Debug/net8.0/refint/NumberGuessingGame.dll
+/Users/christian/Desktop/Fall_2024/CS333/project2/NumberGuessingGame/obj/Debug/net8.0/NumberGuessingGame.pdb
+/Users/christian/Desktop/Fall_2024/CS333/project2/NumberGuessingGame/obj/Debug/net8.0/NumberGuessingGame.genruntimeconfig.cache
+/Users/christian/Desktop/Fall_2024/CS333/project2/NumberGuessingGame/obj/Debug/net8.0/ref/NumberGuessingGame.dll
